@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="menu">
+        <header>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="atividades.html">Atividades</a>
+                <a href="doacao.html">Doação</a>
+                <a href="cadastro.php">Cadastro</a>
+            </nav>
+        </header>
+    </div>
+    <section class="cadastro">
+        <h1>Entrar</h1>
+        <form class="formulario-cadastro">
+            <input type="email" name="email_login" placeholder="Email" required>
+            <input type="password" name="senha_login" placeholder="Senha" required>
+            <button type="submit" class="botao-enviar">Entrar</button>
+        </form>
+    </section>
+    <section class="cadastro">
+    <h2>Cadastrar Conta</h2>
+    <form class="formulario-cadastro">
+        <input type="email" name="email_novo" placeholder="Email" required>
+        <input type="password" name="senha_nova" placeholder="Senha (mín. 6 caracteres)" minlength="6" required>
+        <input type="text" name="cpf" placeholder="CPF" maxlength="11" pattern="\d{11}" title="Digite exatamente 11 números (sem pontos ou traços)" required>
+        <input type="text" name="nome" placeholder="Nome" pattern="[A-Za-zÀ-ÿ\s]{2,}" title="Digite apenas letras" required>
+        <input type="text" name="sobrenome" placeholder="Sobrenome" pattern="[A-Za-zÀ-ÿ\s]{2,}" title="Digite apenas letras" required>
+        <input type="tel" name="telefone" placeholder="Telefone (DDD + número)" maxlength="11" pattern="\d{11}" title="Digite apenas números de telefone (11)" required>
+        <button type="submit" class="botao-enviar">Criar Conta</button>
+    </form>
+</section>
+</body>
+</html>

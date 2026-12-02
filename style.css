@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: arial, sans-serif;
+}
+
+body {
+    background-color: #B8D8EE;
+}
+
+.menu {
+    margin: 0%;
+}
+
+header {
+    background-color: #1B4965;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    text-align: center;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+/*Página - Home*/
+
+.apresentacao {
+    padding: 40px 30px;
+    border-bottom: 2px solid #222;
+    background-color: #CCE3F5;
+}
+
+.apresentacao h1 {
+    text-align: center;
+    color: #1B4965;
+    margin-bottom: 35px;
+}
+
+.conteudo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.imagem {
+    flex: 1;
+    overflow: hidden;
+}
+
+.imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    
+}
+
+.texto {
+    flex: 1;
+    line-height: 1.6;
+    text-align: justify;
+    color: #2B3A4A;
+    font-size: 130%;
+}
+
+.fazemos {
+    padding: 40px 30px;
+    background-color: #CCE3F5;
+}
+
+.fazemos h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #1B4965;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    border: 2px solid #90B4CE;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    border-bottom: 2px solid #222;
+    overflow: hidden;
+}
+
+/*Página - Atividades*/
+
+.atividades {
+    padding: 40px 30px;
+    border-bottom: 2px solid #222;
+    background-color: #BDD9F0;
+}
+
+.atividades:last-child {
+    border-bottom: none;
+}
+
+.atividades h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #1B4965;
+}
+
+.conteudo-atividades {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.conteudo-atividades-invertido {
+    flex-direction: row-reverse;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.imagens {
+    flex: 1;
+    height: 220px;
+    border: 2px solid #90B4CE;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.imagens img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texto-atividade {
+    flex: 1;
+    font-size: 130%;
+    line-height: 1.6;
+    text-align: justify;
+    color: #2B3A4A;
+}
+
+/*Página - Doações*/
+
+.doacao {
+    display: flex;
+    gap: 40px;
+    padding: 40px 30px;
+    align-items: stretch;
+    background-color: #CBE7DF;
+}
+
+.coluna-textos {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.coluna-textos h2 {
+    text-align: center;
+    color: #1B4965;
+}
+
+.caixa-texto-doacao {
+    flex: 1;
+    min-height: 180px;
+    border: 2px solid #90B4CE;
+    border-radius: 25px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: justify;
+    font-size: 130%;
+    color: #2B3A4A;
+    background-color: #fff;
+}
+
+.coluna-formulario {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.coluna-formulario h2 {
+    margin-bottom: 15px;
+    color: #1B4965;
+}
+
+.formulario-doacao {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.formulario-doacao input[type="text"],
+.formulario-doacao input[type="month"],
+.formulario-doacao input[type="number"] {
+    width: 100%;
+    padding: 12px 18px;
+    border: 2px solid #90B4CE;
+    border-radius: 15px;
+    font-size: 120%;
+    background-color: #fff;
+    outline: none;
+}
+
+.linha-dupla {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.linha-dupla input[type="month"]{
+    text-align: center;
+    flex: 2;
+}
+
+.linha-dupla input[type="text"]{
+    text-align: center;
+    flex: 1;
+    min-width: 100px;
+}
+
+.botao-confirmar {
+    width: 65%;
+    padding: 14px 20px;
+    border: 2px solid #90B4CE;
+    border-radius: 20px;
+    background-color: #3A86FF;
+    font-size: 120%;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao-confirmar:hover {
+    background-color: #222;
+    color: #fff;
+}
+
+.caixa-termo {
+    width: 100%;
+    margin-top: 10px;
+    padding: 18px;
+    border: 2px solid #90B4CE;
+    border-radius: 20px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    font-size: 100%;
+}
+
+.caixa-termo input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/*Página de Cadastro*/
+
+.cadastro {
+    padding: 40px 30px;
+    border-bottom: 2px solid #222;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #BDD9F0;
+}
+
+.cadastro:last-child {
+    border-bottom: none;
+}
+
+.cadastro h1,
+.cadastro h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1B4965;
+}
+
+.formulario-cadastro {
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.formulario-cadastro input {
+    width: 100%;
+    padding: 12px 18px;
+    border: 2px solid #90B4CE;
+    border-radius: 15px;
+    font-size: 120%;
+    background-color: #fff;
+    text-align: center;
+    outline: none;
+}
+
+.botao-enviar {
+    margin-top: 5px;
+    padding: 12px 30px;
+    border: 2px solid #90B4CE;
+    border-radius: 15px;
+    background-color: #3A86FF;
+    font-size: 120%;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao-enviar:hover {
+    background-color: #222;
+    color: #fff;
+}

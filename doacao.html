@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="menu">
+        <header>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="atividades.html">Atividades</a>
+                <a href="doacao.html">Doação</a>
+                <a href="cadastro.php">Cadastro</a>
+            </nav>
+        </header>
+    </div>
+    <main class="doacao">
+        <div class="coluna-textos">
+            <h2>Por que sua ajuda importa?</h2>
+            <div class="caixa-texto-doacao">
+                <p>Sua contribuição transforma vidas diretamente em Guarulhos. 
+                    Cada valor doado é integralmente revertido na manutenção gratuita das terapias especializadas como psicologia, 
+                    terapia ocupacional e psicopedagogia, 
+                    além da compra de materiais pedagógicos e 
+                    oficinas de inclusão para centenas de pessoas com autismo e deficiências atendidas anualmente.</p>
+            </div>
+            <div class="caixa-texto-doacao">
+                <p>A Olhar Eficiente atua com total compromisso ético e prestação de contas transparente. 
+                    Todas as doações são destinadas exclusivamente aos projetos de Educação, 
+                    Saúde e Assistência Social da instituição, 
+                    garantindo que o seu apoio chegue de forma segura e responsável às famílias e cuidadores que mais precisam.</p>
+            </div>
+        </div>
+
+        <div class="coluna-formulario">
+            <h2>Dados do cartão</h2>
+            
+            <form class="formulario-doacao">
+                <input type="text" placeholder="Nome completo" pattern="[A-Za-zÀ-ÿ\s]{3,}" title="Digite apenas letras" required>
+                <input type="text" placeholder="CPF" maxlength="11" pattern="\d{11}" title="Digite um CPF válido com 11 números" required>
+                <input type="text" placeholder="Número do cartão" maxlength="16" pattern="\d{16}" title="Digite o número válido do cartão com 16 números" required>
+                
+                <div class="linha-dupla">
+                    <input type="month" title="Validade do cartão" required>
+                    <input type="text" placeholder="CVV" maxlength="3" pattern="\d{3}" title="Digite os 3 números de segurança" required>
+                </div>
+                
+                <input type="number" placeholder="Valor (R$)" min="1" step="0.01" class="campo-menor" required>
+                <label class="caixa-termo">
+                    <input type="checkbox" required>
+                    <span>confirmação do termo de responsabilidade.</span>
+                </label>
+                <button type="submit" class="botao-confirmar">Confirmar Doação</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
